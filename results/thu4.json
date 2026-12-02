@@ -1,0 +1,85 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm HSV và scale/translate lên thu3 để model chịu đổi sáng, màu và kích thước vật giữa ảnh synth và thật.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 61,
+  "labels": "78a567426556",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 19,
+        "fp": 6,
+        "ap50": 64.9,
+        "recall": 57.6,
+        "precision": 76.0
+      },
+      "car": {
+        "support": 108,
+        "tp": 68,
+        "fp": 27,
+        "ap50": 69.3,
+        "recall": 63.0,
+        "precision": 71.6
+      },
+      "all": {
+        "support": 141,
+        "tp": 87,
+        "fp": 33,
+        "ap50": 67.1,
+        "recall": 61.7,
+        "precision": 72.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      }
+    }
+  }
+}

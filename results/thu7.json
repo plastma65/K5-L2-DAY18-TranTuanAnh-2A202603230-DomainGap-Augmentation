@@ -1,0 +1,86 @@
+{
+  "name": "thu7",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Ghép augmentation đơn giản của thu4 với mosaic của thu5, kỳ vọng cộng dồn lợi ích car và person.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 62,
+  "labels": "78a567426556",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 19,
+        "fp": 3,
+        "ap50": 75.7,
+        "recall": 57.6,
+        "precision": 86.4
+      },
+      "car": {
+        "support": 108,
+        "tp": 56,
+        "fp": 14,
+        "ap50": 65.5,
+        "recall": 51.9,
+        "precision": 80.0
+      },
+      "all": {
+        "support": 141,
+        "tp": 75,
+        "fp": 17,
+        "ap50": 70.6,
+        "recall": 53.2,
+        "precision": 81.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}

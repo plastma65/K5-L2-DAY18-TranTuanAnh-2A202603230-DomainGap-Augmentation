@@ -1,0 +1,20 @@
+{
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "min_car": 1
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "translate": 0.1,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Từ thu8 lặp ảnh thật 3 lần để ảnh thật chiếm tỉ trọng lớn hơn synth, kỳ vọng giảm lệch domain."
+}

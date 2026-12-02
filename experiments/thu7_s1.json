@@ -1,0 +1,19 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "translate": 0.1,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Chạy lại cấu hình thu7 với seed 1 để xem mức +21.9 AP50 có ổn định không."
+}

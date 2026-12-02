@@ -1,0 +1,87 @@
+{
+  "name": "thu10",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu9 tăng iterations lên 800 vì mosaic và augmentation mạnh thường cần train lâu hơn.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "min_car": 1
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 800,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 102,
+  "labels": "78a567426556",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 17,
+        "fp": 13,
+        "ap50": 52.8,
+        "recall": 51.5,
+        "precision": 56.7
+      },
+      "car": {
+        "support": 108,
+        "tp": 64,
+        "fp": 11,
+        "ap50": 68.3,
+        "recall": 59.3,
+        "precision": 85.3
+      },
+      "all": {
+        "support": 141,
+        "tp": 81,
+        "fp": 24,
+        "ap50": 60.5,
+        "recall": 57.4,
+        "precision": 77.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}

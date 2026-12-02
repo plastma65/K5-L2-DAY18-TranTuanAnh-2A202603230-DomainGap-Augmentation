@@ -1,0 +1,86 @@
+{
+  "name": "thu7_s1",
+  "protocol": 2,
+  "seed": 1,
+  "config": {
+    "note": "Chạy lại cấu hình thu7 với seed 1 để xem mức +21.9 AP50 có ổn định không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 63,
+  "labels": "78a567426556",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 16,
+        "fp": 4,
+        "ap50": 61.7,
+        "recall": 48.5,
+        "precision": 80.0
+      },
+      "car": {
+        "support": 108,
+        "tp": 66,
+        "fp": 11,
+        "ap50": 72.1,
+        "recall": 61.1,
+        "precision": 85.7
+      },
+      "all": {
+        "support": 141,
+        "tp": 82,
+        "fp": 15,
+        "ap50": 66.9,
+        "recall": 58.2,
+        "precision": 84.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

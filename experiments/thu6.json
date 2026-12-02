@@ -1,0 +1,16 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "style": "fda",
+    "apply_to": "synth"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Từ thu2 tạo bản FDA cho ảnh synth, mượn phổ màu ảnh train thật để thu hẹp domain gap."
+}

@@ -1,0 +1,20 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "min_car": 1
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "translate": 0.1,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Từ thu7 chỉ lấy ảnh synth có ít nhất 1 ô tô vì 217/448 ảnh synth không có car, kỳ vọng tăng AP50 car."
+}

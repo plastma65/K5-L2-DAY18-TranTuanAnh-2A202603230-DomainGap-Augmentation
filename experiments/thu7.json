@@ -1,0 +1,19 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "translate": 0.1,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Ghép augmentation đơn giản của thu4 với mosaic của thu5, kỳ vọng cộng dồn lợi ích car và person."
+}
